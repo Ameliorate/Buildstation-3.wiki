@@ -2,13 +2,11 @@
 
 **Eclipse:**
 
-To create a runnable JAR:
-
-  * Right click the desktop project or the server project and select "Export"
-  * In the next dialog, select "Java -> Runnable Jar", click "Next"
+* Right click the desktop project or the server project and select "Export"
+* In the next dialog, select "Java -> Runnable Jar", click "Next"
 
 <img src="http://libgdx.badlogicgames.com/uploads/Screen%20Shot%202013-08-23%20at%2011.12.45-xTDyPTSMu2.png" width="400"></img>
-  * In the next dialog, specify the launch configuration you use to start the game on the desktop from within Eclipse, and select the output JAR file name
+* In the next dialog, specify the launch configuration you use to start the game on the desktop from within Eclipse, and select the output JAR file name
 
 <img src="http://libgdx.badlogicgames.com/uploads/Screen%20Shot%202013-08-23%20at%2011.16.10-0STXrLHoAH.png" width="400"></img>
 
