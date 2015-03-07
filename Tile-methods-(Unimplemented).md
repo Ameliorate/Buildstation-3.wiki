@@ -15,3 +15,6 @@ void setPos(Coordinate location)
 
 Coordinate getPos()
 * Returns the location of the tile.
+
+Other stuff:
+* The spritestate should be public to allow other tiles to mess with it's appearance.
