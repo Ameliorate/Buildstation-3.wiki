@@ -1,4 +1,5 @@
 **IntelliJ:** [(Stolen from here)](https://github.com/libgdx/libgdx/wiki/Gradle-and-Intellij-IDEA#importing-your-project)
+
 Go to `Import Project`, navigate to your project folder and select the `build.gradle` file. Hit `OK`. In the next dialog, leave all settings as they are and hit `OK` again. Intellij IDEA will now import your project. This can take a while on the first time, as it downloads the Gradle wrapper and some dependencies.
 
 **Eclipse:** (Assuming latest)
