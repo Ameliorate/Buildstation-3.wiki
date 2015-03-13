@@ -1,4 +1,5 @@
 **IntelliJ:**
+
 1. Run > Edit Configurations > The green + button > Application
 2. Under the name field enter "Desktop"
 3. The ... button across from Main class: > DesktopLauncher
