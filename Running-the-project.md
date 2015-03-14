@@ -4,10 +4,12 @@
 2. Under the name field enter "Desktop"
 3. The ... button across from Main class: > DesktopLauncher
 4. ... across from working directory > Arrow next to Buildstation-3 that starts selected > Arrow next to core > assets > OK
+4. Use classpath of mod... > desktop
 5. Apply (End client setup)
 6. Run > Edit Configurations > The green + button > Application
 7. Under the name field enter "Server"
 8. The ... button across from Main class: > ServerLauncher
+8. Use classpath of mod... > server
 9. Apply > OK (End server setup)
 10. You only need to do this once. 
 11. To launch:
