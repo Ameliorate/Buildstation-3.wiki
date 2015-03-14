@@ -3,6 +3,7 @@
 1. Gradle button along the right side of your screen > Buildstation-3 > :desktop/:server > dist
 2. Check in $ClonedDirectory/desktop/build/libs/desktop-r# for the desktop
 3. or in $ClonedDirectory/server/build/libs/server-r# for the server.
+4. Alternitively you can use Gradle button > Buildstation-3 > dist to compile everything.
 
 
 **Eclipse:** (Copied and modified from [here.](https://github.com/libgdx/libgdx/wiki/Deploying-your-application#deploy-to-windowslinuxmac-os-x))
