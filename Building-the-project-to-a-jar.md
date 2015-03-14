@@ -1,4 +1,5 @@
 **IntelliJ:**
+
 1. Gradle button along the right side of your screen > Buildstation-3 > :desktop/:server > dist
 2. Check in $ClonedDirectory/desktop/build/libs/desktop-r# for the desktop
 3. or in $ClonedDirectory/server/build/libs/server-r# for the server.
