@@ -6,4 +6,5 @@
 * One class per file.
 * One variable per declaration.
 * Modifiers go in the order of public protected private abstract static final transient volatile synchronized native strictfp
+* Use `if (x == false)` or `if (x == true)` instead of `if (!x)` or `if (x)`. This makes things a but less confusing.
 
