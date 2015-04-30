@@ -1,2 +1,3 @@
 * Libgdx -- http://libgdx.badlogicgames.com/
-* Json Simple -- https://code.google.com/p/json-simple/
+* Kryonet -- https://github.com/EsotericSoftware/kryonet
+* Kryo -- https://github.com/EsotericSoftware/kryo
